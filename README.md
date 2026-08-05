@@ -12,10 +12,10 @@
 
 <!-- Social & Stats Badges -->
 <div align="center">
-  <a href="http://linkedin.com/in/BuiltByHarshil">
+  <a href="http://linkedin.com">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://www.kaggle.com/BuiltByHarshil">
+  <a href="https://kaggle.com">
     <img src="https://shields.io" alt="Kaggle" />
   </a>
   <img src="https://komarev.com" alt="Profile Views" />
@@ -25,7 +25,7 @@
 
 <!-- Hidden Academic & Tech Payload (Collapsed by Default) -->
 <details>
-<summary>🧬 View  Academic & Tech Payload</summary>
+<summary>🧬 View Environment Variables & Toolkit</summary>
 
 ```python
 class StudentMLEngineer:
@@ -42,7 +42,7 @@ class StudentMLEngineer:
         
         self.current_toolkit = {
             "languages": ["Python", "C", "C++", "OOP", "SQL", "MySQL"],
-            "ml_dl": ["CNN", "NLP", "Scikit-Learn", "Tensor Flow"],
+            "ml_dl": ["CNN", "NLP", "Scikit-Learn", "Tensor Flow", "Keras"],
             "libraries": ["PyTorch", "NumPy", "Pandas", "Matplotlib"],
             "tools": ["Git", "Linux", "Jupyter Notebooks", "VS Code", "Tableau"]
         }
@@ -61,24 +61,42 @@ print(harshil.objective())
 <!-- About Me Section -->
 ### 🚀 About Me
 
-I am a **BTech Computer Science** student actively bridging the gap between theoretical computer science and practical Artificial Intelligence. 
+I am a **BTech Computer Science** student focused on practical machine learning and core software engineering principles. I spend most of my time moving models out of research notebooks and implementing them into clean, functional code.
 
-*   🧠 **Core Focus** — Designing neural architectures (CNNs), exploring Natural Language Processing (NLP), and optimization.
-*   ⚙️ **System Thinking** — Applying Object-Oriented Programming (OOP) design patterns to write clean, maintainable ML logic.
-*   📊 **Data Visualisation** — Transforming raw data insights using analytical tools like Tableau and Matplotlib.
-*   🎯 **Current Goal** — Seeking upcoming opportunities in AI/ML engineering and data science roles.
+*   🧠 **Core Focus** — Training Deep Learning models (specifically CNNs), exploring text processing with NLP, and understanding algorithm efficiency.
+*   ⚙️ **Code Structure** — Writing modular, maintainable code using structured OOP principles rather than just stitching together quick scripts.
+*   📊 **Data Analytics** — Wrangling complex datasets and building straightforward, clear data tracking dashboards with Tableau and Matplotlib.
+*   🎯 **Current Track** — Open to engineering collaborations, open-source projects, and summer internship opportunities in the AI/ML space.
 
 <br />
 
 <!-- Tech Stack Section -->
-### 🧠 Tech Stack & AI Arsenal
+### ⚙️ Skills & Toolkit
 
 | **Domain** | **Technologies** |
 | :--- | :--- |
-| **🤖 Machine & Deep Learning** | ![TensorFlow](https://shields.io) ![Scikit-Learn](https://shields.io) <img src="https://shields.io" alt="CNN"/> <img src="https://shields.io" alt="NLP"/> |
+| **🤖 ML & Deep Learning** | ![TensorFlow](https://shields.io) ![Keras](https://shields.io) ![Scikit-Learn](https://shields.io) <img src="https://shields.io" alt="CNN"/> <img src="https://shields.io" alt="NLP"/> |
 | **📚 Core ML Libraries** | ![PyTorch](https://shields.io) ![Pandas](https://shields.io) ![NumPy](https://shields.io) <img src="https://shields.io" alt="Matplotlib"/> |
 | **💻 Languages & Paradigms** | ![Python](https://shields.io) ![C++](https://shields.io) ![C](https://shields.io) ![MySQL](https://shields.io) <img src="https://shields.io" alt="OOP"/> |
-| **🛠 Dev Tools & Analytics** | ![Git](https://shields.io) ![Jupyter](https://shields.io) ![Linux](https://shields.io) ![VS Code](https://shields.io) ![Tableau](https://shields.io) |
+| **🛠 Dev Tools & Systems** | ![Git](https://shields.io) ![Jupyter](https://shields.io) ![Linux](https://shields.io) ![VS Code](https://shields.io) ![Tableau](https://shields.io) |
+
+<br />
+
+<!-- NEW SECTION: Featured Projects -->
+### 🛠️ Featured Work
+
+| **Project** | **Core Stack** | **Brief Context** |
+| :--- | :--- | :--- |
+| [Cat-vs-Dog-Image-Classification-using-CNN](https://github.com) | `TensorFlow`, `Keras`, `CNN` | CNN image classifier distinguishing between cats and dogs using data augmentation. |
+| [Credit-Card-Fraud-Detection](https://github.com) | `Scikit-Learn`, `Pandas`, `NumPy` | Machine learning workflow handling severe class imbalances to identify fraudulent charges. |
+| [Secure-Login-System-](https://github.com) | `Python`, `Cryptography`, `OOP` | Secure local platform authorization console using password encryption mechanics. |
+
+<br />
+
+<!-- NEW SECTION: Active Tracking -->
+### 🎯 Current Learning Track
+* 🏗️ Exploring **MLOps** fundamentals to understand how models are packaged into Docker containers.
+* 📈 Studying advanced architectural concepts in **Computer Vision** networks.
 
 <br />
 
@@ -96,7 +114,7 @@ I am a **BTech Computer Science** student actively bridging the gap between theo
 ### 🤝 Let's Connect
 
 <div align="center">
-  <a href="http://linkedin.com/in/BuiltByHarshil">
+  <a href="http://linkedin.com">
     <img src="https://shields.io" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:BuiltByHarshil@gmail.com">
