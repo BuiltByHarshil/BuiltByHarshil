@@ -90,7 +90,7 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 <!-- GitHub Stats -->
 ### 📈 GitHub Activity & Status
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=BuiltByHarshil&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true" alt="Harshil's Stats" />&nbsp;&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com?user=BuiltByHarshil&theme=default&hide_border=false" alt="Harshil's Streak" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BuiltByHarshil&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true&width=420" alt="Harshil's Stats" />&nbsp;&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com?user=BuiltByHarshil&theme=default&hide_border=false&card_width=420" alt="Harshil's Streak" />
 </div>
 <hr />
 
