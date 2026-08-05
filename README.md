@@ -89,25 +89,18 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 
 <!-- GitHub Stats -->
 ### 📈 GitHub Activity & Status
-
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=BuiltByHarshil&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true" alt="Harshil's Stats" />
-<br/>
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=BuiltByHarshil&theme=default&hide_border=false" alt="Harshil's Streak" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BuiltByHarshil&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true" alt="Harshil's Stats" />&nbsp;&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com?user=BuiltByHarshil&theme=default&hide_border=false" alt="Harshil's Streak" />
 </div>
-
-<br />
-
-<!-- Footer / Connect -->
 <hr />
 
 <!-- 100% Stable Local Graphic Reference Footer -->
 <div align="center">
   <object data="./assets/footer.svg" type="image/svg+xml" width="100%" height="60"></object>
   
-  <p style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; color: #59636E; margin-top: 10px;">
-    ✨ <a href="https://github.com/BuiltByHarshil?tab=repositories" style="color: #0969DA; text-decoration: none; font-weight: 600;">Built•By•Harshil</a> | 🎯 Open for AI & ML Internships | 
-    <a href="#SVG-animation" style="color: #0969DA; text-decoration: none; font-weight: 500;">🌐 Let's Connect ▲</a>
+  <p align="center" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 20px; color: #59636E; margin-top: 10px;">
+    <a href="https://github.com/BuiltByHarshil?tab=repositories"><kbd style="color: #0969DA; font-weight: 600; font-size: 20px; background: transparent; border: none; box-shadow: none;">✨ Built•By•Harshil</kbd></a> | 
+    <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#66;&#117;&#105;&#108;&#116;&#66;&#121;&#72;&#97;&#114;&#115;&#104;&#105;&#108;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;" style="text-decoration: none;"><kbd style="color: #0969DA; font-weight: 600; font-size: 20px; background: transparent; border: none; box-shadow: none;">🎯 Open for AI & ML Internships</kbd></a> | 
+    <a href="#SVG-animation"><kbd style="color: #0969DA; font-weight: 500; font-size: 20px; background: transparent; border: none; box-shadow: none;">🌐 Let's Connect ▲</kbd></a>
   </p>
 </div>
