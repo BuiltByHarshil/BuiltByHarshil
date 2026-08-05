@@ -1,15 +1,23 @@
-<!-- Typing SVG Animation -->
+<!-- Typing SVG Animation with Cyberpunk Slate Background -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=500&height=50&lines=Building+scalable,+intelligent+systems...;Training+Deep+Learning+models+(CNNs);Moving+models+from+notebooks+to+production!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=4500&pause=1200&color=33FFF0&background=161B22&center=true&vCenter=true&width=530&height=50&lines=Aspiring+Machine+Learning+Engineer...;Building+practical+AI+%26+ML+systems...;Building+Vector+Search+%26+RAG...;Fine-tuning+Open+Source+LLMs...;Training+CNNs+%26+NLP+models...;Experimenting+with+AI+Agents...;Moving+notebooks+to+production!" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- Social & Stats Badges -->
-<div align="center">
-  <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<div align="center" id="social-badges">
+  <!-- Email (visible connect) -->
+  <a href="mailto:258828811+BuiltByHarshil@users.noreply.github.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email Me Securely" />
   </a>
+  
+  <!-- LinkedIn (visible connect) -->
+  <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  
+  <!-- Ka (visible connect) -->
   <a href="https://kaggle.com/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </a>
@@ -92,10 +100,14 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 <br />
 
 <!-- Footer / Connect -->
-### 🤝 Let's Connect
+<hr />
 
+<!-- 100% Stable Local Graphic Reference Footer -->
 <div align="center">
-  <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
+  <img src="./assets/footer.svg" width="100%" alt="Profile Footer Wave" />
+  
+  <p style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; color: #59636E; margin-top: 10px;">
+    ✨ <a href="https://github.com" style="color: #0969DA; text-decoration: none; font-weight: 600;">BuiltByHarshil</a> | 🎯 Open for AI & ML Internships | 
+    <a href="#social-badges" style="color: #0969DA; text-decoration: none; font-weight: 500;">🌐 Let's Connect ▲</a>
+  </p>
 </div>
