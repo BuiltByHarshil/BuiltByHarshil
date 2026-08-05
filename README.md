@@ -18,41 +18,6 @@
 
 <br />
 
-<!-- Hidden Academic & Tech Payload (Collapsed by Default) -->
-<details>
-<summary>🧬 View Environment Variables & Toolkit</summary>
-
-&#96;&#96;&#96;python
-class StudentMLEngineer:
-    def __init__(self):
-        self.name = "Harshil"
-        self.role = "BTech CSE Student"
-        self.aspiration = "AI & ML Engineer"
-        
-        self.academic_focus = [
-            "Data Structures & Algorithms", 
-            "Neural Networks", 
-            "Statistical Methods"
-        ]
-        
-        self.current_toolkit = {
-            "languages": ["Python", "C", "C++", "OOP", "SQL", "MySQL"],
-            "ml_dl": ["CNN", "NLP", "Scikit-Learn", "Tensor Flow", "Keras"],
-            "libraries": ["PyTorch", "NumPy", "Pandas", "Matplotlib"],
-            "tools": ["Git", "Linux", "Jupyter Notebooks", "VS Code", "Tableau"]
-        }
-
-    def objective(self):
-        return "Building scalable, intelligent systems from the ground up."
-
-# Instantiating goals
-harshil = StudentMLEngineer()
-print(harshil.objective())
-&#96;&#96;&#96;
-</details>
-
-<br />
-
 <!-- About Me Section -->
 ### 🚀 About Me
 
