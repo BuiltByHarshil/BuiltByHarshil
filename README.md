@@ -1,8 +1,3 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=26&duration=4000&pause=1000&color=0969DA&center=true&vCenter=true&width=800&height=80&lines=Harshil+Joshi;BTech+CSE+Student;Aspiring+AI+%26+ML+Engineer" alt="Header Banner" />
-</div>
-
 <!-- Typing SVG Animation -->
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -104,8 +99,6 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 ### 📈 GitHub Activity & Status
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BuiltByHarshil&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true" alt="Harshil's Stats" />
-  <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=BuiltByHarshil&theme=default&hide_border=false" alt="Harshil's Streak" />
 </div>
 
