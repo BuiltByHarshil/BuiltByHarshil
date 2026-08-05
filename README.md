@@ -104,7 +104,7 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 
 <!-- 100% Stable Local Graphic Reference Footer -->
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Profile Footer Wave" />
+  <object data="./assets/footer.svg" type="image/svg+xml" width="100%" height="60"></object>
   
   <p style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; color: #59636E; margin-top: 10px;">
     ✨ <a href="https://github.com/BuiltByHarshil?tab=repositories" style="color: #0969DA; text-decoration: none; font-weight: 600;">Built•By•Harshil</a> | 🎯 Open for AI & ML Internships | 
