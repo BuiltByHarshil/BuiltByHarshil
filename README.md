@@ -7,15 +7,34 @@
 
 <!-- Social & Stats Badges -->
 <div align="center">
-  <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank">
+  <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://kaggle.com/BuiltByHarshil" target="_blank">
+  <a href="https://kaggle.com/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </a>
+
+  <!-- GitHub profile (visible connect) -->
+  <a href="https://github.com/BuiltByHarshil" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <!-- Optional: Contact via Issues (uncomment to use) -->
+  <!--
+  <a href="https://github.com/BuiltByHarshil/BuiltByHarshil/issues/new?body=Hi%20Harshil%2C%0A%0AI'd%20like%20to%20get%20in%20touch%20about%3A%0A%0A" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Contact%20me-Issues-blue?style=for-the-badge&logo=github" alt="Contact via Issues" />
+  </a>
+  -->
+
+  <!-- Optional: Discussions (uncomment to use) -->
+  <!--
+  <a href="https://github.com/BuiltByHarshil/BuiltByHarshil/discussions/new" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Discuss-GitHub%20Discussions-6cc644?style=for-the-badge&logo=github" alt="Discuss" />
+  </a>
+  -->
+
   <img src="https://komarev.com/ghpvc/?username=BuiltByHarshil&color=0969DA&style=for-the-badge" alt="Profile Views" />
 </div>
-
 <br />
 
 <!-- About Me Section -->
@@ -78,8 +97,5 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 <div align="center">
   <a href="https://linkedin.com/in/BuiltByHarshil" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:BuiltByHarshil@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
 </div>
