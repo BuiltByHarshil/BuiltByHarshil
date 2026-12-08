@@ -46,7 +46,7 @@
 <br />
 
 <!-- About Me Section -->
-### 🚀 About Me
+### About Me
 
 I am a **BTech Computer Science** student focused on practical machine learning and core software engineering principles. I spend most of my time moving models out of research notebooks and implementing them into clean, functional code.
 
@@ -70,7 +70,7 @@ I am a **BTech Computer Science** student focused on practical machine learning 
 <br />
 
 <!-- NEW SECTION: Featured Projects -->
-### 🛠️ Featured Work
+### Featured Work
 
 | **Project** | **Core Stack** | **Brief Context** |
 | :--- | :--- | :--- |
